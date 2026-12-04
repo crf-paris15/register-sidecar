@@ -11,33 +11,33 @@
     "prettier:check": "prettier --check \"**/*.{ts,tsx,js,md,mdx,css,yaml}\""
   },
   "dependencies": {
-    "@1password/sdk": "^0.5.0",
+    "@1password/sdk": "^0.6.0",
     "@cantoo/pdf-lib": "^2.11.1",
-    "better-sqlite3": "^13.0.3",
-    "dotenv": "^18.0.5",
-    "express": "^5.2.1",
-    "libphonenumber-js": "^1.13.14",
-    "puppeteer": "^25.12.0",
+    "better-sqlite3": "^13.2.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "libphonenumber-js": "^1.13.18",
+    "puppeteer": "^26.0.0",
     "totp-generator": "^2.0.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/express": "^5.0.6",
-    "@types/node": "^26.6.4",
-    "@typescript-eslint/eslint-plugin": "^8.71.0",
-    "@typescript-eslint/parser": "^8.71.0",
-    "eslint": "^10.12.0",
-    "eslint-config-prettier": "^10.1.8",
+    "@types/node": "^26.6.11",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
     "jiti": "^2.7.0",
     "nodemon": "^3.1.14",
-    "prettier": "3.9.9",
+    "prettier": "3.10.2",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.71.0"
+    "typescript-eslint": "^8.74.0"
   },
   "engines": {
     "node": "26"
   },
-  "packageManager": "pnpm@12.8.1",
+  "packageManager": "pnpm@12.26.0",
   "type": "module"
 }

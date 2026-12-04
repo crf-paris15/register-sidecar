@@ -37,6 +37,7 @@ const ACTIVITY_CORRESPONDENCE_TABLE: ActivityCorrespondenceTable = {
   "RLF (Rétablissement des Liens Familiaux)": [
     "Action de rétablissement des liens familiaux",
   ],
+  "Soutien psychologique en établissement": ["Accueil famille-enfant"],
   "Urgence et Secourisme": ["Urgence et Secourisme"],
 };
 
