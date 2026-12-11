@@ -544,7 +544,9 @@ const registerBenevoleOnGaia = async (
       path: LOGS_PATH + "error_" + Date.now() + "_gaia.png",
     });
 
-    await browser.close();
+    console.log("Failed to register user");
+
+    browser.close();
     return false;
   }
 };
