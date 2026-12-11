@@ -5,6 +5,7 @@ import Database from "better-sqlite3";
 import { fillForm, verifySecret } from "./helpers.ts";
 import { registerUser } from "./gaia.ts";
 import parsePhoneNumber from "libphonenumber-js";
+import { createLogsRouter } from "./logs.ts";
 
 // Types
 
@@ -433,6 +434,8 @@ const LOCK_URL = process.env.LOCK_URL || "";
 const LOCK_API_KEY = process.env.LOCK_API_KEY || "";
 const LOCK_GROUP_ID = process.env.LOCK_GROUP_ID || "";
 const LOCK_ID = process.env.LOCK_ID || "";
+const LOGS_PATH = process.env.LOGS_PATH || "";
+const LOGS_PASSWORD = process.env.LOGS_PASSWORD || "";
 const DB_PATH = process.env.DB_PATH || "";
 const MEDIA_PATH = process.env.MEDIA_PATH || "";
 const VERSION = process.env.GIT_TAG || "dev";
@@ -442,6 +445,7 @@ const VERSION = process.env.GIT_TAG || "dev";
 const app = express();
 app.disable("x-powered-by");
 app.use(express.json());
+app.use("/logs", createLogsRouter(LOGS_PATH, LOGS_PASSWORD));
 
 // DB configuration
 
